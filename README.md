@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Template Management Test Suite
 
 End-to-end automated testing for template management functionality using Cypress and Cucumber BDD.
@@ -233,3 +234,6 @@ This is a test project for demonstration purposes.
 ---
 
 **Status**: ✅ All tests passing | 🚀 Ready for demo
+=======
+# productionPortal
+>>>>>>> b2752dd6cdc52ea17acf2df344f5c2f91fbb0e67
